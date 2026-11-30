@@ -3,15 +3,13 @@
   ### Introduce
 
   <p>
-    <b>Full-Stack / Product Engineer</b> (since 2022.10)<br>
-    Want to do anything with JavaScript — from database queries to mobile app releases.
+    Full-Stack / Product Engineer (since 2022.10)<br>
+    Want to do anything with JavaScript.
   </p>
 
   <p>
-    <b>End-to-End Ownership</b><br>
-    Build and operate the whole stack — React Native app, Next.js webview and landing pages, Node.js API, and AWS infrastructure.<br><br>
-    <b>Performance &amp; Reliability</b><br>
-    Improve performance through bottleneck profiling, removing redundant calls, and measuring metrics before and after each release.
+    Building and operating React Native apps, Next.js web, Node.js APIs, and AWS infra.<br>
+    When something is slow, I profile it, fix it, and check the numbers before and after release.
   </p>
 
   ### App & Web
